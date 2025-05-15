@@ -1,0 +1,4 @@
+__pycache__/
+coffres.json
+coffresalices.json
+*.tmp
