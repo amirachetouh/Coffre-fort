@@ -31,7 +31,3 @@ Tests : `python -m unittest discover -s tests -t .`
 - La clé privée de signature n’est pas conservée : la signature contrôle l’intégrité mais ne prouve pas l’identité de l’auteur.
 - Un mot de passe faible reste attaquable, et le fichier peut être supprimé ou remplacé par une ancienne version.
 - Projet éducatif, non audité.
-
-## Ancienne version
-
-Les coffres sont désormais dans `coffres.json`. L’ancien `coffresalices.json` n’est pas relu.
